@@ -1,0 +1,75 @@
+Dataset shape: (569, 31)
+
+First five rows:
+    diagnosis  radius_mean  ...  symmetry_worst  fractal_dimension_worst
+0          1        17.99  ...          0.4601                  0.11890
+1          1        20.57  ...          0.2750                  0.08902
+2          1        19.69  ...          0.3613                  0.08758
+3          1        11.42  ...          0.6638                  0.17300
+4          1        20.29  ...          0.2364                  0.07678
+
+[5 rows x 31 columns]
+
+Data types:
+ diagnosis                    int64
+radius_mean                float64
+texture_mean               float64
+perimeter_mean             float64
+area_mean                  float64
+smoothness_mean            float64
+compactness_mean           float64
+concavity_mean             float64
+concave points_mean        float64
+symmetry_mean              float64
+fractal_dimension_mean     float64
+radius_se                  float64
+texture_se                 float64
+perimeter_se               float64
+area_se                    float64
+smoothness_se              float64
+compactness_se             float64
+concavity_se               float64
+concave points_se          float64
+symmetry_se                float64
+fractal_dimension_se       float64
+radius_worst               float64
+texture_worst              float64
+perimeter_worst            float64
+area_worst                 float64
+smoothness_worst           float64
+compactness_worst          float64
+concavity_worst            float64
+concave points_worst       float64
+symmetry_worst             float64
+fractal_dimension_worst    float64
+dtype: object
+
+Missing values: 0
+Duplicate rows: 0
+
+Target counts:
+ diagnosis
+Benign (0)       357
+Malignant (1)    212
+Name: count, dtype: int64
+Majority/minority ratio: 1.68
+
+STDERR:
+Traceback (most recent call last):
+  File "/mnt/data/Breast_Cancer_Diagnosis_Decision_Tree_Project/src/train.py", line 60, in <module>
+    sns.countplot(x=y.map(class_names))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/seaborn/categorical.py", line 2661, in countplot
+    color = _default_color(ax.bar, hue, color, kwargs, saturation)
+  File "/opt/pyvenv/lib/python3.13/site-packages/seaborn/utils.py", line 142, in _default_color
+    color = desaturate(color, saturation)
+  File "/opt/pyvenv/lib/python3.13/site-packages/seaborn/utils.py", line 168, in desaturate
+    rgb = to_rgb(color)
+  File "/opt/pyvenv/lib/python3.13/site-packages/matplotlib/colors.py", line 529, in to_rgb
+    return to_rgba(c)[:3]
+           ~~~~~~~^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/matplotlib/colors.py", line 317, in to_rgba
+    rgba = _to_rgba_no_colorcycle(c, alpha)
+  File "/opt/pyvenv/lib/python3.13/site-packages/matplotlib/colors.py", line 401, in _to_rgba_no_colorcycle
+    raise ValueError(f"Invalid RGBA argument: {orig_c!r}")
+ValueError: Invalid RGBA argument: None

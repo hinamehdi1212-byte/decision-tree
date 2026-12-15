@@ -1,0 +1,14 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.local
+# Keep the supplied raw dataset tracked in this self-contained project.
+# Ignore generated artifacts; they can be recreated by running src/train.py.
+outputs/figures/*.png
+outputs/*.csv
+outputs/*.json
+models/*.joblib
